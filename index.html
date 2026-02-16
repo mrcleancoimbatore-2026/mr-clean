@@ -525,6 +525,52 @@
         .pricing {
             background: var(--black);
         }
+        .time-slots {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 40px;
+        }
+
+        .slot {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 14px;
+            padding: 22px 20px;
+            transition: all 0.4s ease;
+        }
+
+        .slot:hover {
+            border-color: rgba(255,255,255,0.2);
+            background: rgba(255,255,255,0.06);
+        }
+
+        .slot-title {
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: #aaa;
+            margin-bottom: 8px;
+        }
+
+        .slot-time {
+            font-size: 22px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 6px;
+        }
+
+        .slot-desc {
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .slot-note {
+            margin-top: 35px;
+            font-size: 12px;
+            color: #777;
+            text-align: center;
+        }
+
 
         .pricing-card {
             max-width: 500px;
@@ -888,6 +934,42 @@
         </div>
     </section>
 
+     <!-- CTA Section -->
+    <section class="cta-section">
+    <h2 class="cta-title reveal">Your Time. Perfected.</h2>
+
+    <p class="cta-text reveal">
+        A fixed daily schedule. The same time, every day.
+        So your car is always ready before you step out.
+    </p>
+
+    <div class="time-slots">
+
+        <div class="slot reveal">
+            <h3 class="slot-title">MORNING PRESTIGE</h3>
+            <p class="slot-time">6:00 AM – 8:00 AM</p>
+            <p class="slot-desc">Prepared before your day begins.</p>
+        </div>
+
+        <div class="slot reveal">
+            <h3 class="slot-title">EXECUTIVE DAY</h3>
+            <p class="slot-time">8:00 AM – 10:00 AM</p>
+            <p class="slot-desc">Maintained while your day unfolds.</p>
+        </div>
+
+        <div class="slot reveal">
+            <h3 class="slot-title">EVENING ARRIVAL</h3>
+            <p class="slot-time">4:30 PM – 6:30 PM</p>
+            <p class="slot-desc">Return to a spotless finish.</p>
+        </div>
+
+    </div>
+
+    <p class="slot-note reveal">
+        Each membership is assigned one fixed time slot to maintain precision and consistency.
+    </p>
+</section>
+
     <!-- Process Section -->
     <section class="process" id="process">
         <div class="section-header reveal">
@@ -927,7 +1009,7 @@
         <div class="pricing-card reveal">
             <span class="pricing-badge">Limited to 20</span>
             <p class="pricing-name">Premium Membership</p>
-            <p class="pricing-price">₹6,999<span>/month</span></p>
+            <p class="pricing-price">₹7,999<span>/month</span></p>
             <p class="pricing-period">Daily Service • 30 Days</p>
             <ul class="pricing-features">
                 <li>
